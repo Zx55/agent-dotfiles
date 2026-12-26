@@ -110,6 +110,19 @@ Do not add:
 
 Ask a brief clarification when the company, ticker, time horizon, or requested decision frame is materially ambiguous.
 
+## Research Framework
+
+Preserve the user's questions, constraints, and requested structure. If the user asks to forward a prompt verbatim, leave it unchanged. For broad fundamental research, ask Dayu to address any material gaps using four questions:
+
+1. What need endures, and why would customers keep paying this company to meet it?
+2. Can the company retain excess returns despite competition? How does any advantage work, and what does it cost to maintain?
+3. What cash returns can new investment earn relative to its cost of capital? How much can the company reinvest at attractive returns, and for how long?
+4. How do capital allocation and dilution affect cash distributions and the long-term value of each common share?
+
+Ask Dayu to test the proposed mechanisms against operating and financial evidence, trace earnings into cash, and identify what would overturn material judgments. Leave room for negative or inconclusive answers.
+
+Read [references/research-framework.md](references/research-framework.md) when preparing broad research or selecting evidence for a focused business question. Include only relevant questions in the actual prompt. Keep narrow follow-ups focused and skip the framework for factual lookups and document preparation. Do not impose four sections or add unrequested valuation work.
+
 ## Output Delivery
 
 Use `--output` for every Dayu prompt, regardless of expected answer length. The CLI writes the final answer to Markdown and suppresses the answer body from terminal output while retaining progress, warnings, label hints, and the final absolute path.

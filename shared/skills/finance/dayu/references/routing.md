@@ -41,6 +41,19 @@ Do not add:
 
 Ask a brief clarification when the ticker, company identity, time horizon, or decision frame is materially ambiguous.
 
+### Choosing Research Depth
+
+Use the user's objective to select questions from the [research framework](research-framework.md). Preserve explicit limits, including requests to pass a prompt unchanged. Put the selected questions into the Dayu prompt in the user's language. Avoid duplicating what the user already covered.
+
+| User request | Prompt preparation |
+|---|---|
+| “深入分析这家公司，长期看是不是好生意？” | Cover all four questions, cash conversion, and evidence that could change the conclusion. Weight them by materiality. |
+| “这次扩产值得吗？” | Focus on demand for the extra output, capital required, ramp-up, and incremental cash returns. |
+| “这季度毛利率为什么下降？” | Explain the period's drivers. Examine durable competitive pressure only where it helps explain the change. |
+| “上面说的回购实际注销了多少？” | Use the existing thread and verify the specific figure and date. Skip the broader capital allocation review. |
+| “去年经营现金流是多少？” or “准备好最新年报” | Request only the figure and its source or the filing preparation task. |
+| “只按这三个问题写一份报告” | Keep the three questions in order. Integrate relevant checks within them and respect any exclusions. |
+
 ## Label Registry
 
 Before creating a label:
