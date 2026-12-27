@@ -123,6 +123,8 @@ Ask Dayu to test the proposed mechanisms against operating and financial evidenc
 
 Read [references/research-framework.md](references/research-framework.md) when preparing broad research or selecting evidence for a focused business question. Include only relevant questions in the actual prompt. Keep narrow follow-ups focused and skip the framework for factual lookups and document preparation. Do not impose four sections or add unrequested valuation work.
 
+When using the framework for a commercial bank, banking group, or material banking segment, also consult the [bank research guide](references/industries/banks.md). Apply it only to the banking questions in scope. Send the selected checks directly to Dayu in the user's language. For other industries, use the general framework.
+
 ## Output Delivery
 
 Use `--output` for every Dayu prompt, regardless of expected answer length. The CLI writes the final answer to Markdown and suppresses the answer body from terminal output while retaining progress, warnings, label hints, and the final absolute path.

@@ -49,5 +49,6 @@ For example, to test brand pricing power, compare realized prices, volumes, mark
 - **Consumer goods.** Compare sell-through with shipments, repeat purchases, price premiums, channel inventories, and promotion costs.
 - **Cyclical manufacturing and farming.** Compare like-for-like unit costs, utilization, replacement needs, and liquidity through a downturn. Separate commodity prices from operating efficiency.
 - **Platforms and subscription software.** Test retention and cohort economics after acquisition costs, subsidies, and product investment. Check equity compensation and net dilution.
-- **Banks and insurers.** Use risk-adjusted returns on incremental equity, capital requirements, solvency, and distribution capacity in place of industrial free cash flow and ROIC. Examine funding and credit costs for banks, underwriting and liability costs for insurers.
+- **Banks.** Use the [bank research guide](industries/banks.md) to test funding advantages, credit losses, returns on incremental equity, and the capital and cash available for distribution. These replace industrial free cash flow and ROIC checks for banking operations.
+- **Insurers.** Use risk-adjusted returns on incremental equity, capital requirements, solvency, and distribution capacity in place of industrial free cash flow and ROIC. Examine underwriting and liability costs.
 - **Utilities.** Relate replacement spending, regulated returns, cost recovery delays, debt service, and distributable cash to the concession or tariff regime.
